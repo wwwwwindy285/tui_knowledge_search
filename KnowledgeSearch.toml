@@ -1,0 +1,10 @@
+knowledge_dir = "docs"
+max_preview_lines = 10
+case_sensitive = false
+allowed_extensions = [
+    "md",
+    "markdown",
+    "txt",
+]
+db_path = "search_index.db"
+enable_watcher = false
